@@ -1,12 +1,14 @@
-.PHONY: clean
+.PHONY: all clean test
 
-all: README.md index.html
+all: node_modules
+	./build
+
+test: node_modules
+	npm test
+
+node_modules: package.json
+	npm install
+	touch node_modules
 
 clean:
-	rm -f README.md
-
-README.md: scripts/build-readme queries.json
-	scripts/build-readme > README.md
-
-index.html: scripts/build-index queries.json
-	scripts/build-index > index.html
+	rm -rf node_modules

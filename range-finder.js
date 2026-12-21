@@ -92,7 +92,7 @@ Fudgel.component('range-finder', {
         }
 
         this.max = this.toFixed(max);
-        this.exact = this.min === this.max && this.match('', max);;
+        this.exact = this.min === this.max && this.match('', max);
 
         // Finally, set up listeners.
         const notify = () => this.recalculate();

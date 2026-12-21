@@ -12,4 +12,26 @@ Finds a list of all active media queries supported by your browser. Will show yo
 
 ## How it works
 
-The repository contains a file called `queries.json` that drives everything. Update it and run \`make\` to build the HTML and the README using Node.js.
+The repository contains a file called `queries.json` that drives everything. Each entry is one media feature:
+
+* `enum` features list every keyword in `values`; CSS rules show the ones that match.
+* `range` features are measured by the `<range-finder>` element in `range-finder.js`, which searches with `window.matchMedia()` for the edges of the current value in each of the listed `units`, to `decimals` places.
+* `mediaType` lists media types such as `print` and `screen`.
+
+The page listens for changes, so resizing the window or changing a system setting (such as dark mode) updates it right away.
+
+## Building
+
+`index.html` (the page served by GitHub Pages) and this `README.md` are generated from the `*.hbs` templates. Do not edit them by hand. With Node.js 20 or newer:
+
+```sh
+npm install
+npm run build   # or: make
+npm test
+```
+
+Commit the regenerated files along with your change. CI rebuilds them and fails if they are out of date, then deploys the page to GitHub Pages from `master`.
+
+## License
+
+See [LICENSE.md](LICENSE.md).

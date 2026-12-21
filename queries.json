@@ -3,7 +3,7 @@
         "name": "Media Type",
         "mediaType": true,
         "values": ["print", "screen"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media#media_types",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media#media_types",
         "description": "The output device type.",
         "valueDescriptions": [
             {
@@ -20,7 +20,7 @@
         "name": "any-hover",
         "enum": true,
         "values": ["hover", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/any-hover",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/any-hover",
         "description": "Can the user hover over elements? This can match multiple queries.",
         "valueDescriptions": [
             {
@@ -37,7 +37,7 @@
         "name": "any-pointer",
         "enum": true,
         "values": ["coarse", "fine", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/any-pointer",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/any-pointer",
         "description": "Is there a pointing device? How accurate is it? This can match multiple queries.",
         "valueDescriptions": [
             {
@@ -59,7 +59,7 @@
         "range": true,
         "units": ["/1"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/aspect-ratio",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/aspect-ratio",
         "description": "The width-to-height aspect ratio of the viewport. This is converted to a decimal number, e.g. 16/9 becomes 1.77778."
     },
     {
@@ -67,7 +67,7 @@
         "range": true,
         "units": [""],
         "decimals": 0,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/color",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/color",
         "description": "Number of bits of color per color component.",
         "valueDescriptions": [
             {
@@ -80,7 +80,7 @@
         "name": "color-gamut",
         "enum": true,
         "values": ["p3", "rec2020", "srgb"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/color-gamut",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/color-gamut",
         "description": "Color range supported for output.",
         "valueDescriptions": [
             {
@@ -102,7 +102,7 @@
         "range": true,
         "units": [""],
         "decimals": 0,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/color-index",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/color-index",
         "description": "Number of indexed colors for display.",
         "valueDescriptions": [
             {
@@ -116,7 +116,7 @@
         "range": true,
         "units": ["/1"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/device-aspect-ratio",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/device-aspect-ratio",
         "description": "DEPRECATED - Width-to-height aspect ratio of output."
     },
     {
@@ -124,14 +124,14 @@
         "range": true,
         "units": ["em", "px"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/device-height",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/device-height",
         "description": "DEPRECATED - Output device height."
     },
     {
         "name": "device-posture",
         "enum": true,
         "values": ["continuous", "folded"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/device-posture",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/device-posture",
         "description": "If viewport is flat or folded.",
         "valueDescriptions": [
             {
@@ -149,14 +149,14 @@
         "range": true,
         "units": ["em", "px"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/device-width",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/device-width",
         "description": "DEPRECATED - Output device width."
     },
     {
         "name": "display-mode",
         "enum": true,
         "values": ["browser", "fullscreen", "minimal-ui", "picture-in-picture", "standalone", "window-controls-overlay"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/display-mode",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/display-mode",
         "description": "How the application is being displayed.",
         "valueDescriptions": [
             {
@@ -189,7 +189,7 @@
         "name": "dynamic-range",
         "enum": true,
         "values": ["high", "standard"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/dynamic-range",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/dynamic-range",
         "description": "The combination of brightness, contrast ratio, and color depth.",
         "valueDescriptions": [
             {
@@ -206,7 +206,7 @@
         "name": "forced-colors",
         "enum": true,
         "values": ["active", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors",
         "description": "Does the user agent restrict colors?",
         "valueDescriptions": [
             {
@@ -223,7 +223,7 @@
         "name": "grid",
         "enum": true,
         "values": ["0", "1"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/grid",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/grid",
         "description": "Does the device use a grid or a bitmap screen?",
         "valueDescriptions": [
             {
@@ -241,14 +241,31 @@
         "range": true,
         "units": ["em", "px"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/height",
-        "description": " The output device height."
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/height",
+        "description": "Height of the viewport, including scrollbar."
+    },
+    {
+        "name": "horizontal-viewport-segments",
+        "enum": true,
+        "values": ["1", "2"],
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/horizontal-viewport-segments",
+        "description": "Number of viewport segments laid out side by side horizontally, such as on a foldable or dual-screen device.",
+        "valueDescriptions": [
+            {
+                "value": "1",
+                "description": "The viewport is not split into segments."
+            },
+            {
+                "value": "2",
+                "description": "The viewport is split into two segments side by side, such as by a fold or hinge."
+            }
+        ]
     },
     {
         "name": "hover",
         "enum": true,
         "values": ["hover", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/hover",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/hover",
         "description": "Can the user hover over elements?",
         "valueDescriptions": [
             {
@@ -265,7 +282,7 @@
         "name": "inverted-colors",
         "enum": true,
         "values": ["inverted", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/inverted-colors",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/inverted-colors",
         "description": "Is the user agent or OS inverting colors?",
         "valueDescriptions": [
             {
@@ -283,7 +300,7 @@
         "range": true,
         "units": [""],
         "decimals": 0,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/monochrome",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/monochrome",
         "description": "Bits per pixel in the device's monochrome frame buffer.",
         "valueDescriptions": [
             {
@@ -296,7 +313,7 @@
         "name": "orientation",
         "enum": true,
         "values": ["landscape", "portrait"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/orientation",
         "description": "Viewport orientation.",
         "valueDescriptions": [
             {
@@ -313,7 +330,7 @@
         "name": "overflow-block",
         "enum": true,
         "values": ["none", "optional-paged", "paged", "scroll"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/overflow-block",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/overflow-block",
         "description": "How does the device handle overflows along the block axis?",
         "valueDescriptions": [
             {
@@ -338,7 +355,7 @@
         "name": "overflow-inline",
         "enum": true,
         "values": ["none", "scroll"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/overflow-inline",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/overflow-inline",
         "description": "Can content overflowing the inline axis be scrolled?",
         "valueDescriptions": [
             {
@@ -355,7 +372,7 @@
         "name": "pointer",
         "enum": true,
         "values": ["coarse", "fine", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/pointer",
         "description": "Is the input a pointing device? How accurate is it?",
         "valueDescriptions": [
             {
@@ -376,7 +393,7 @@
         "name": "prefers-color-scheme",
         "enum": true,
         "values": ["dark", "light"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme",
         "description": "Does the user prefer a light or dark color scheme?",
         "valueDescriptions": [
             {
@@ -393,7 +410,7 @@
         "name": "prefers-contrast",
         "enum": true,
         "values": ["custom", "less", "no-preference", "more"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-contrast",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-contrast",
         "description": "Did the user change the amount of contrast between adjacent colors?",
         "valueDescriptions": [
             {
@@ -418,7 +435,7 @@
         "name": "prefers-reduced-data",
         "enum": true,
         "values": ["no-preference", "reduce"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-data",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-data",
         "description": "Has the user requested web content that consumes less bandwidth?",
         "valueDescriptions": [
             {
@@ -435,7 +452,7 @@
         "name": "prefers-reduced-motion",
         "enum": true,
         "values": ["no-preference", "reduce"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
         "description": "Does the user prefer less motion?",
         "valueDescriptions": [
             {
@@ -452,7 +469,7 @@
         "name": "prefers-reduced-transparency",
         "enum": true,
         "values": ["no-preference", "reduce"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-transparency",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-transparency",
         "description": "Does the user want less transparency or translucent layer effects?",
         "valueDescriptions": [
             {
@@ -470,14 +487,14 @@
         "range": true,
         "units": ["dpi", "dpcm", "dppx"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/resolution",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/resolution",
         "description": "Output pixel density."
     },
     {
         "name": "scan",
         "enum": true,
         "values": ["interlace", "progressive"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/scan",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/scan",
         "description": "Is the display progressive or interlaced?",
         "valueDescriptions": [
             {
@@ -494,7 +511,7 @@
         "name": "scripting",
         "enum": true,
         "values": ["enabled", "initial-only", "none"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/scripting",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/scripting",
         "description": "Is JavaScript enabled?",
         "valueDescriptions": [
             {
@@ -503,7 +520,7 @@
             },
             {
                 "value": "initial-only",
-                "description": "JavaScript is enabled, but the user has requested that it be disabled after the initial page load."
+                "description": "Scripts run only during the initial page load and cannot change the page afterward, such as when printing."
             },
             {
                 "value": "none",
@@ -515,7 +532,7 @@
         "name": "shape",
         "enum": true,
         "values": ["rect", "round"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/shape",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/shape",
         "description": "Distinguish regular and round displays.",
         "valueDescriptions": [
             {
@@ -532,7 +549,7 @@
         "name": "update",
         "enum": true,
         "values": ["none", "slow", "fast"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/update",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/update",
         "description": "How frequently can the device modify the appearance of content.",
         "valueDescriptions": [
             {
@@ -550,10 +567,27 @@
         ]
     },
     {
+        "name": "vertical-viewport-segments",
+        "enum": true,
+        "values": ["1", "2"],
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/vertical-viewport-segments",
+        "description": "Number of viewport segments stacked vertically, such as on a foldable or dual-screen device.",
+        "valueDescriptions": [
+            {
+                "value": "1",
+                "description": "The viewport is not split into segments."
+            },
+            {
+                "value": "2",
+                "description": "The viewport is split into two segments stacked, such as by a fold or hinge."
+            }
+        ]
+    },
+    {
         "name": "video-dynamic-range",
         "enum": true,
         "values": ["high", "standard"],
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/video-dynamic-range",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/video-dynamic-range",
         "description": "Combination of brightness, contrast ratio, and color depth supported by video.",
         "valueDescriptions": [
             {
@@ -571,7 +605,7 @@
         "range": true,
         "units": ["em", "px"],
         "decimals": 5,
-        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/width",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/width",
         "description": "Width of the viewport, including scrollbar."
     }
 ]
