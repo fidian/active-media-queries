@@ -3,10 +3,10 @@ Fudgel.component('range-finder', {
     template: `@media
         <span *if="invalid">({{query}}) /* {{invalid}} */</span>
         <span *if="!invalid">
-            <span *if="!exact && min === max">
+            <span *if="between">
                 (min-{{query}}: {{min}}{{unit}}) and (max-{{query}}: {{max}}{{unit}}) /* Actual value is within this range */
             </span>
-            <span *if="!exact && min !== max">
+            <span *if="!between && !exact">
                 ({{query}}: {{min}}{{unit}}) and ({{query}}: {{max}}{{unit}}) /* Exact queries match a range */
             </span>
             <span *if="exact">
@@ -31,13 +31,6 @@ Fudgel.component('range-finder', {
         }
 
         this.decimalsNum = +this.decimals;
-        this.invalid = false;
-
-        if (!this.match('min-', 0)) {
-            this.invalid = `min-${this.query}: 0 failed to match`;
-            return;
-        }
-
         this.recalculate();
     }
 
@@ -47,8 +40,17 @@ Fudgel.component('range-finder', {
             removeListener();
         }
 
+        this.removeListeners = [];
+        this.invalid = false;
+        this.between = false;
+        this.exact = false;
+
+        if (!this.match('min-', 0)) {
+            this.invalid = `min-${this.query}: 0 failed to match`;
+            return;
+        }
+
         // Scan and find the edge for maximum using a base-10 search.
-        let min = 0;
         let max = 1;
         const minSize = Math.pow(10, -this.decimalsNum);
 
@@ -77,36 +79,49 @@ Fudgel.component('range-finder', {
             step /= 10;
         }
 
-        // We now have a border where going smaller does not match.
-        this.min = this.toFixed(max);
+        // The smallest value where "max-" matches. The actual value is at
+        // or below this.
+        const upper = max;
+        let lower = max;
 
-        // Scan larger to find the maximum
-        step = initialStep;
+        if (this.match('min-', upper)) {
+            // Scan larger to find the largest value where "min-" matches.
+            // Browsers can match exact queries over a range of values.
+            step = initialStep;
 
-        while (step >= minSize) {
-            while (this.match('min-', max + step)) {
-                max += step;
+            while (step >= minSize) {
+                while (this.match('min-', lower + step)) {
+                    lower += step;
+                }
+
+                step /= 10;
             }
 
-            step /= 10;
+            this.min = this.toFixed(upper);
+            this.max = this.toFixed(lower);
+            this.exact = this.min === this.max && this.match('', upper);
+        } else {
+            // The actual value is between two steps, such as an aspect
+            // ratio of 16/9 with 5 decimal places.
+            lower = upper - minSize;
+            this.between = true;
+            this.min = this.toFixed(lower);
+            this.max = this.toFixed(upper);
         }
 
-        this.max = this.toFixed(max);
-        this.exact = this.min === this.max && this.match('', max);
-
-        // Finally, set up listeners.
+        // Finally, set up listeners. Each one changes when the value moves
+        // out of the range found above, in one direction or the other.
         const notify = () => this.recalculate();
-        const withinQueryList = window.matchMedia(this.matchQuery('', max))
-        withinQueryList.addEventListener('change', notify);
-        const beyondQueryList = window.matchMedia(this.matchQuery('', max + minSize))
-        beyondQueryList.addEventListener('change', notify);
-        this.removeListeners.push(() => withinQueryList.removeEventListener('change', notify));
-        this.removeListeners.push(() => beyondQueryList.removeEventListener('change', notify));
+
+        for (const query of [this.matchQuery('min-', Math.min(lower, upper)), this.matchQuery('max-', Math.max(lower, upper))]) {
+            const queryList = window.matchMedia(query);
+            queryList.addEventListener('change', notify);
+            this.removeListeners.push(() => queryList.removeEventListener('change', notify));
+        }
     }
 
     match(type, value) {
         const query = this.matchQuery(type, value);
-        //console.log(query, window.matchMedia(query).matches);
         return window.matchMedia(query).matches;
     }
 
