@@ -68,4 +68,4 @@ Commit the regenerated files along with your change. CI rebuilds them and fails 
 
 ## License
 
-See [LICENSE.md](LICENSE.md).
+This project is licensed under the [MIT License](LICENSE.md).
