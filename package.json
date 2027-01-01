@@ -21,7 +21,7 @@
         "test": "node --test"
     },
     "dependencies": {
-        "fudgel": "^4.1.1",
+        "fudgel": "^4.3.0",
         "handlebars": "^4.7.10"
     }
 }
